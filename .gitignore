@@ -1,0 +1,18 @@
+.venv/
+.env
+__pycache__/
+*.pyc
+output_*/
+*.log
+caption_projects/
+_work_audio/
+_raw_transcriptions/
+build/
+dist/
+*.egg-info/
+
+# 개인 수업/출판사 자료 전용 실험 파일
+README_전사_준비.md
+run_transcription.sh
+transcribe_lesson.py
+generate_publisher_caption_projects.py
